@@ -1,0 +1,11 @@
+node_modules/
+client/node_modules/
+data/
+uploads/
+public/
+.env
+client/src/environments/environment.local.ts
+supabase/.temp/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,353 @@
+/* ==========================================================================
+   Printable leave application and payslip sheets
+   ========================================================================== */
+
+.print-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 900px;
+  margin: 0 auto 14px;
+  flex-wrap: wrap;
+}
+
+.leave-form-sheet,
+.payslip-sheet {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 46px 50px 38px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 10px 34px rgba(36, 50, 43, 0.07);
+  color: #2c3630;
+}
+
+.form-letterhead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 17px;
+  border-bottom: 2px solid #314d3e;
+}
+
+.form-company {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.form-company-rule {
+  display: block;
+  width: 4px;
+  height: 37px;
+  margin-top: 1px;
+  border-radius: 1px;
+  background: #356859;
+  flex: none;
+}
+
+.form-company > div { display: flex; flex-direction: column; }
+.form-company strong {
+  color: #26332d;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+.form-company span:not(.form-company-rule) {
+  margin-top: 2px;
+  color: #7b857e;
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.form-doc-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  color: #7b857e;
+  font-size: 8.5px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.form-title-block {
+  padding: 22px 0 17px;
+  border-bottom: 1px solid #e2ded3;
+}
+.form-title-block h1 {
+  color: #26332d;
+  font-size: 25px;
+  font-weight: 680;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+.form-title-block p {
+  margin-top: 4px;
+  color: #777f79;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.form-title-block > .badge { margin-top: 8px; }
+
+.payslip-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.form-block {
+  padding: 17px 0 2px;
+}
+.form-block h2 {
+  margin-bottom: 8px;
+  color: #314d3e;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.form-table {
+  display: grid;
+  gap: 0 24px;
+  margin-bottom: 8px;
+}
+.form-table.two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.form-table.three-col { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.form-table > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eceae2;
+}
+.form-table > div > span {
+  color: #7f8881;
+  font-size: 8px;
+  font-weight: 650;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.form-table > div > strong {
+  color: #2c3630;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: pre-line;
+}
+
+.form-field {
+  padding: 6px 0;
+  border-bottom: 1px solid #eceae2;
+}
+.form-field > span {
+  display: block;
+  color: #7f8881;
+  font-size: 8px;
+  font-weight: 650;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.form-field p {
+  margin-top: 2px;
+  color: #2c3630;
+  font-size: 10.5px;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+
+.signature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px;
+  padding-top: 29px;
+}
+.signature-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.signature-line {
+  height: 1px;
+  margin-bottom: 5px;
+  background: #9da69f;
+}
+.signature-box strong {
+  color: #2c3630;
+  font-size: 9.5px;
+  font-weight: 600;
+}
+.signature-box span:not(.signature-line) {
+  color: #7f8881;
+  font-size: 8px;
+  letter-spacing: 0.02em;
+}
+
+.form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 32px;
+  padding-top: 10px;
+  border-top: 1px solid #e2ded3;
+  color: #929a94;
+  font-size: 7.5px;
+  line-height: 1.4;
+}
+
+/* ------------------------------------------------------------------ payslip */
+.payslip-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 2px;
+}
+
+.payslip-panel {
+  padding: 13px 15px 5px;
+  border: 1px solid #e5e1d7;
+  border-radius: 3px;
+  background: #fdfcf8;
+}
+.payslip-panel h2 { margin-bottom: 4px; }
+
+.payslip-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid #ebe8e0;
+  color: #4a5650;
+  font-size: 9.5px;
+  line-height: 1.4;
+}
+.payslip-line strong { color: #2c3630; font-size: 10px; font-weight: 600; white-space: nowrap; }
+.payslip-line-total {
+  border-bottom: 0;
+  color: #26332d;
+  font-weight: 650;
+}
+.payslip-line-total strong { font-weight: 700; }
+
+.net-pay-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 17px 0 4px;
+  padding: 13px 16px;
+  border: 1px solid #cbded0;
+  border-radius: 3px;
+  background: #f1f6f1;
+}
+.net-pay-block span {
+  color: #3f5f4c;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.net-pay-block strong {
+  color: #2c503b;
+  font-size: 20px;
+  font-weight: 680;
+  letter-spacing: -0.02em;
+}
+
+.payslip-note {
+  margin-top: 22px;
+  padding-top: 9px;
+  border-top: 1px solid #eceae2;
+  color: #8a938c;
+  font-size: 7.5px;
+  line-height: 1.5;
+}
+
+/* -------------------------------------------------------------------- print */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 15mm;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #1f2823;
+    font-size: 10pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sidebar,
+  .topbar,
+  .app-foot,
+  .nav-backdrop,
+  .no-print,
+  app-toast-host {
+    display: none !important;
+  }
+
+  .app-shell,
+  .app-main {
+    display: block !important;
+    min-height: 0 !important;
+  }
+
+  .content {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .leave-form-sheet,
+  .payslip-sheet {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .form-letterhead { border-bottom-color: #314d3e; }
+  .form-title-block h1 { font-size: 20pt; }
+  .form-block,
+  .payslip-panel,
+  .signature-grid,
+  .net-pay-block {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .form-block { padding-top: 13px; }
+  .form-footer { margin-top: 24px; }
+  .payslip-note { margin-top: 18px; }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .badge {
+    border: 1px solid #b9c8bd !important;
+    background: transparent !important;
+    color: #2a5347 !important;
+  }
+
+  .badge::before { background: #2a5347 !important; }
+}

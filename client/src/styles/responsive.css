@@ -1,0 +1,167 @@
+/* ==========================================================================
+   Cross-page responsive refinements
+   ========================================================================== */
+
+@media (max-width: 1340px) {
+  .content { max-width: 1240px; }
+}
+
+@media (max-width: 1180px) {
+  .calendar-day { min-height: 106px; }
+  .team-grid { grid-template-columns: repeat(auto-fit, minmax(285px, 1fr)); }
+}
+
+@media (max-width: 900px) {
+  .page-head { align-items: flex-start; }
+  .page-actions { gap: 6px; }
+  .leave-form-sheet,
+  .payslip-sheet { padding: 34px 32px 30px; }
+  .form-footer { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .signature-grid { gap: 32px; }
+}
+
+@media (max-width: 760px) {
+  .page-head { margin-bottom: 18px; }
+  .page-sub { font-size: 12.5px; }
+  .page-actions .btn { min-height: 35px; font-size: 12px; }
+
+  .field input,
+  .field select,
+  .field textarea,
+  .search-field input { font-size: 16px; }
+
+  .form-actions { align-items: stretch; }
+  .form-actions .btn { flex: 1 1 auto; }
+  .form-actions .btn-ghost { flex: 0 1 auto; }
+
+  .topbar-pop {
+    position: fixed;
+    top: 62px;
+    right: 10px;
+    left: 10px;
+    width: auto;
+    max-width: none;
+  }
+  .account-pop {
+    top: 58px;
+    right: 10px;
+    left: auto;
+    width: min(250px, calc(100vw - 20px));
+  }
+  .notif-pop { top: 58px; }
+  .notif-list { max-height: min(360px, calc(100vh - 190px)); }
+
+  .leave-form-sheet,
+  .payslip-sheet { padding: 24px 19px 24px; border-radius: 3px; }
+  .form-letterhead { flex-direction: column; gap: 8px; }
+  .form-doc-meta { flex-direction: row; align-items: center; gap: 12px; }
+  .form-title-block { padding: 17px 0 13px; }
+  .form-title-block h1 { font-size: 21px; }
+  .form-table.two-col { grid-template-columns: 1fr; gap: 0; }
+  .form-table.three-col { grid-template-columns: 1fr; }
+  .payslip-columns { grid-template-columns: 1fr; gap: 10px; }
+  .signature-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 22px; }
+  .net-pay-block strong { font-size: 17px; }
+  .payslip-title { flex-wrap: wrap; gap: 8px; }
+
+  .modal-sm,
+  .modal-md,
+  .modal-lg { max-width: 100%; }
+
+  .section-head h2 { font-size: 13px; }
+
+  .team-summary { gap: 9px; }
+  .team-summary-item { border-right: 0; padding-right: 5px; }
+  .team-summary-item span { display: none; }
+
+  .report-columns { gap: 11px; }
+  .report-bar-value { font-size: 9.5px; }
+
+  .credit-grid { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+  .credit-value strong { font-size: 24px; }
+
+  .calendar-card-head { align-items: flex-start; }
+  .calendar-nav { margin-left: auto; }
+  .calendar-day { min-height: 100px; }
+
+  .notifications-layout { gap: 11px; }
+  .notification-item { padding-top: 11px; padding-bottom: 11px; }
+
+  .profile-card { padding-top: 21px; }
+
+  .table-wrap {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .page-actions .btn {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 560px) {
+  .page-title { font-size: 22px; letter-spacing: -0.02em; }
+  .page-actions { width: 100%; }
+  .page-actions .btn { flex: 1 1 auto; }
+  .page-actions .btn-ghost { flex: 0 1 auto; }
+  .page-actions .btn-primary { flex: 1 1 auto; }
+
+  .card-head { gap: 10px; }
+  .card-title { font-size: 14px; }
+  .card-sub { font-size: 11.5px; }
+
+  .demo-grid { grid-template-columns: 1fr; }
+  .login-heading h1 { font-size: 27px; }
+
+  .toast-stack { bottom: 10px; }
+
+  .empty-state { padding: 35px 18px; }
+  .loading-state { padding: 35px 18px; }
+
+  .form-section-head h2 { font-size: 13px; }
+  .check-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .check-metric { padding: 8px; }
+  .check-metric strong { font-size: 14px; }
+
+  .type-hint { align-items: flex-start; }
+  .selected-range { align-items: flex-start; }
+  .selected-range span { display: block; }
+  .selected-range strong { display: block; margin-top: 2px; }
+
+  .calendar-nav .btn { padding: 0 9px; }
+  .calendar-legend { gap: 9px; padding-left: 13px; padding-right: 13px; }
+
+  .team-summary-item strong { font-size: 14px; }
+  .team-credit-row { grid-template-columns: minmax(80px, 1fr) auto 44px; }
+  .team-credit-bar { width: 44px; }
+
+  .report-bar-row { grid-template-columns: minmax(75px, 1fr) minmax(48px, 1fr) auto; gap: 6px; }
+  .report-bar-track { height: 6px; }
+  .report-bars { padding-left: 14px; padding-right: 14px; }
+
+  .profile-detail-grid { grid-template-columns: 1fr; }
+
+  .leave-form-sheet,
+  .payslip-sheet { padding: 20px 15px 22px; }
+  .form-table > div { padding: 5px 0; }
+  .payslip-panel { padding-left: 11px; padding-right: 11px; }
+
+  .modal-head h2 { font-size: 17px; }
+  .modal-head p { font-size: 11.5px; }
+  .modal-actions .btn { flex: 1 1 auto; }
+
+  .nav-open .sidebar { width: min(270px, 86vw); }
+}
+
+@media (max-width: 390px) {
+  .content { padding-left: 12px; padding-right: 12px; }
+  .app-foot { padding-left: 12px; padding-right: 12px; }
+  .login-panel { padding-left: 16px; padding-right: 16px; }
+  .stat-card { padding: 11px; }
+  .stat-icon { width: 32px; height: 32px; }
+  .stat-card strong { font-size: 18px; }
+  .topbar { padding-left: 9px; padding-right: 9px; }
+  .topbar-title { font-size: 12.5px; }
+  .calendar-nav .btn { display: none; }
+  .credit-grid { grid-template-columns: 1fr; }
+}
