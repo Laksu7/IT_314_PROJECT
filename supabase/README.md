@@ -37,7 +37,7 @@ and the `profiles.status` value.
 
 ## 3. Create the administrator (never through public sign-up)
 
-1. **Authentication → Users → Invite user** and invite `alhakimhaji2@gmail.com`.
+1. **Authentication → Users → Invite user** and invite `hajialhakim2@gmail.com`.
 2. The invite email lets Al Hakim choose his own password. No password is stored in
    this repository.
 3. Back in the **SQL Editor**, run this snippet. It looks the invited user up by
@@ -49,9 +49,9 @@ declare v_id uuid;
 begin
   select id into v_id
     from public.profiles
-   where lower(email) = lower('alhakimhaji2@gmail.com');
+   where lower(email) = lower('hajialhakim2@gmail.com');
   if v_id is null then
-    raise exception 'No profile found. Invite alhakimhaji2@gmail.com first.';
+    raise exception 'No profile found. Invite hajialhakim2@gmail.com first.';
   end if;
   update public.profiles
      set role = 'admin', status = 'active', full_name = 'Al Hakim'
