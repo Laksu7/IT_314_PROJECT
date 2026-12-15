@@ -26,8 +26,8 @@ The public client configuration lives in
 ```ts
 export const environment = {
   production: false,
-  supabaseUrl: 'https://qjuaugfmsbjlvururidu.supabase.co',
-  supabasePublishableKey: 'sb_publishable_-AkXl6wg_B8MCQdXLjTmQA_o6lV0x5C',
+  supabaseUrl: 'https://aeubwzwsghejrxecbbxd.supabase.co',
+  supabasePublishableKey: 'sb_publishable_thJJI5saxiUEdacz3xmlHQ_J3-4R4Dx',
 };
 ```
 
