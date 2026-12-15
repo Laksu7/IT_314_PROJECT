@@ -7,6 +7,6 @@
  */
 export const environment = {
   production: false,
-  supabaseUrl: 'https://aeubwzwsghejrxecbbxd.supabase.co',
-  supabasePublishableKey: 'sb_publishable_thJJI5saxiUEdacz3xmlHQ_J3-4R4Dx',
+  supabaseUrl: 'https://qjuaugfmsbjlvururidu.supabase.co',
+  supabasePublishableKey: 'sb_publishable_-AkXl6wg_B8MCQdXLjTmQA_o6lV0x5C',
 };

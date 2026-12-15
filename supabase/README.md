@@ -1,6 +1,6 @@
 # Supabase setup
 
-Project URL: `https://aeubwzwsghejrxecbbxd.supabase.co`
+Project URL: `https://qjuaugfmsbjlvururidu.supabase.co`
 
 The publishable key is safe to ship in the Angular client. The **secret** key and the
 database password must never be committed or sent to the browser.
@@ -77,7 +77,7 @@ The public configuration is in `client/src/environments/environment.ts`:
 ```ts
 export const environment = {
   production: false,
-  supabaseUrl: 'https://aeubwzwsghejrxecbbxd.supabase.co',
+  supabaseUrl: 'https://qjuaugfmsbjlvururidu.supabase.co',
   supabasePublishableKey: 'sb_publishable_...',
 };
 ```
