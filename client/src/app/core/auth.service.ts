@@ -34,8 +34,8 @@ function friendly(message: string): string {
   if (text.includes('user already registered') || text.includes('already been registered')) {
     return 'An account with that email address already exists.';
   }
-  if (text.includes('rate limit') || text.includes('too many')) {
-    return 'Too many attempts. Please wait a moment and try again.';
+  if (text.includes('rate limit') || text.includes('too many') || text.includes('security purposes') || text.includes('after')) {
+    return 'Too many attempts. Please wait a few minutes before trying again.';
   }
   if (text.includes('password should be')) return 'Choose a stronger password (at least 8 characters).';
   if (text.includes('weak password')) return 'Choose a stronger password (at least 8 characters).';
